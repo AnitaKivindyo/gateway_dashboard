@@ -1,0 +1,30 @@
+# Virtual environment
+venv/
+env/
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.Pyo 
+*.pyd
+.Python
+
+#IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+#Streamlit
+.streamlit/
+
+#Data files
+data/
+
+#Logs
+*.log
